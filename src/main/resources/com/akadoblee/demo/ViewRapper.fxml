@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="553.0" prefWidth="944.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.akadoblee.demo.ViewRapperController">
+
+   <children>
+
+      <HBox alignment="CENTER" layoutX="152.0" layoutY="46.0" prefHeight="28.0" prefWidth="641.0" styleClass="header" stylesheets="@styles.css">
+                  
+         <children>
+
+            <Label fx:id="homeLabel" prefHeight="31.0" prefWidth="119.0" styleClass="header-link" text="HOME" textFill="WHITE">
+   
+               <cursor>
+
+                  <Cursor fx:constant="HAND" />
+    
+                </cursor>
+
+               </Label>
+
+            <Label fx:id="favoritesLabel" prefHeight="31.0" prefWidth="157.0" styleClass="header-link" text="FAVORITES" textFill="WHITE">
+  
+               <cursor>
+
+                  <Cursor fx:constant="HAND" />
+
+               </cursor>
+
+            </Label>
+
+            <Label fx:id="searchRapperLabel" prefHeight="31.0" prefWidth="205.0" styleClass="header-link" text="SEARCH RAPPER" textFill="WHITE">
+
+               <cursor>
+
+                  <Cursor fx:constant="HAND" />
+         
+                </cursor>
+
+            </Label>
+
+            <Label fx:id="addRapperLabel" prefHeight="28.0" prefWidth="126.0" styleClass="header-link" text="ADD RAPPER" textFill="WHITE">
+
+               <cursor> 
+
+                  <Cursor fx:constant="HAND" />
+
+                </cursor>
+
+            </Label>
+         
+         </children>
+
+      </HBox>
+
+   <Pane layoutX="287.0" layoutY="128.0" prefHeight="371.0" prefWidth="371.0" styleClass="view-rapper-image">
+
+      <clip>
+
+         <Rectangle arcHeight="20.0" arcWidth="20.0" height="371.0" width="371.0" />
+            
+      </clip>
+
+   </Pane>
+
+   <Label layoutX="128.0" layoutY="159.0" styleClass="view-rapper-property" text="AKA" textFill="WHITE" />
+   <Label layoutX="92.0" layoutY="183.0" styleClass="view-rapper-info" text="DRAKE" textFill="WHITE" />
+
+   <Label layoutX="42.0" layoutY="356.0" styleClass="view-rapper-property" text="MOST STREAMED ALBUM" textFill="WHITE" />
+   <Label layoutX="63.0" layoutY="380.0" styleClass="view-rapper-info" text="SCORPION" textFill="WHITE" />
+
+   <Label layoutX="757.0" layoutY="159.0" styleClass="view-rapper-property" text="REAL NAME" textFill="WHITE" />
+   <Label layoutX="684.0" layoutY="183.0" styleClass="view-rapper-info" text="AUBREY DRAKE" textFill="WHITE" />
+   <Label layoutX="734.0" layoutY="228.0" styleClass="view-rapper-info" text="GRAHAM" textFill="WHITE" />
+
+   <Label layoutX="706.0" layoutY="356.0" styleClass="view-rapper-property" text="MOST STREAMED SONG" textFill="WHITE" />
+   <Label layoutX="714.0" layoutY="380.0" styleClass="view-rapper-info" text="ONE DANCE" textFill="WHITE" />
+
+   </children>
+
+</Pane>
